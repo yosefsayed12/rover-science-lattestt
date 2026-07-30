@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #0F081A;    
+    color: #FFFFFF;
+    /* height: 3000px; */
+}
+
+
+
+main .hero{
+    height: 100vh;
+    position: relative;
+    margin-bottom: 5%;
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* background: rgb(16 4 38 / 60%); */
+}
+
+main .hero img{
+    background-size: cover;
+    background-position: top; 
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content{
+    position: absolute;
+    top: 30%;
+    right: 5%;
+}
+
+#scout {
+    font-size: 4em;
+    margin-bottom: -10%;
+}
+.clan-name{
+    /* color: #F4C430; */
+    color: #C7921B;
+    font-size: 7em;
+    margin-bottom: -10%;
+}
+
+.uni {
+    font-size: 4em;
+}
+.qoute{
+    padding: 3px;
+    border-right: 2px solid #F4C430;
+}
+
+/* #join {
+    margin-right: 50%;
+}
+
+#join::after{
+    content: "  ◀️";
+} */
+
+#about{
+    width: 100%;
+    position: relative;
+}
+#about-title::before{
+    content: "⚜️   ";
+    color: #F4C430;
+}
+
+#about-content{
+    margin: 1% 20% 0;
+
+}
+
+#about-title, .title-leader, .title-activity{
+    text-align: center;
+    margin-bottom: 3%;
+    font-size: 2.5rem;
+    font-weight: 700;
+    /* color: #F4C430; */
+}
+
+.para{
+    line-height: 2;
+}
+
+#about::after{
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 2px;
+    background-color: #F4C430;
+    bottom: -10%;
+    right: 15%;
+}
+
+#team-leader{
+    margin-top: 5%;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #F4C430;
+    width: 100%;
+    background-color: #05020a;
+}
+
+footer > *{
+    flex: 1;
+}
+
+
+.right-secttion, .mid-right, .mid-left, .left{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+}
+
+.mid-right, .mid-left, .left{
+    font-size: 15px;
+    margin-top: 2%;
+    border-right: 2px solid rgb(41, 39, 39);
+}
+
+
+.left p{
+    margin-left: 20%;
+}
+
+.mid-left .e-mail{
+    margin-top: 3%;
+}
+
+.left a, .mid-left .e-mail{
+    font-size: 12px;
+}
+footer .right-secttion img {
+    width: 100px;
+    height: 100px;
+}
+
+.right-secttion .uni1 {
+    color: #F4C430;
+}
+
+.left a:hover, .e-mail span:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.footerpara{
+    color: gray;
+}
+
+.scoile i:hover {
+    cursor: pointer;
+}
+
+.scoile i{
+    font-size: 20px;
+}
+
+.scoile {
+    display: flex;
+    gap: 30px;
+    margin-top: 10%;
+}
+
+#activity{
+    background-color: #1E1530;
+    border-top: 1px solid #C7921B;
+    border-bottom: 1px solid #C7921B;
+    padding: 1%;
+}
+
+.type-of-activities{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px
+}
+
+.type-of-activities > *{
+    flex: 1;
+}
+
+.act{
+    /* background-color: #0F081A; */
+    background-color: #181126;
+    /* background-color: #2A1E45; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    /* border: 1px solid rgba(244, 196, 48, 0.12); */
+    /* border: 1px solid rgba(199, 146, 27, 0.35); */
+    transition: 0.3s;
+    padding: 35px;
+    position: relative;
+}
+
+.act:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 30px rgba(190, 170, 255, 0.18);
+    /* border-color: #F4C430; */
+}
+
+.type-of-activities i {
+    font-size: 48px;
+    position: absolute;
+    top: -20px;
+}
+
+.type-of-activities p {
+    /* color: #F4C430; */
+    color: #C7921B;
+    margin: 25px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.type-of-activities span{
+    font-size: 16px;
+    line-height: 2;
+    color: #8F8A99;
+}
+
+.title-leader::after, .title-activity::after{
+    content: "";
+    position: absolute;
+    margin-top: -5px;
+    right: 45%;
+    display: block;
+    height: 1px;
+    width: 10%;
+    background-color:#C7921B;
+}
+/* for outline logo in background
+ .outline-photo{
+    z-index: -99;
+    position: absolute;
+    width: 100%;
+    opacity: .08;
+    overflow: hidden;
+    top: 30%;
+    
+} */
+
